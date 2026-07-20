@@ -1,6 +1,6 @@
-# Akash Gaikwad — Portfolio
+# bhushan nimkar — Portfolio
 
-This is a minimal, responsive static portfolio template for Akash Gaikwad.
+This is a minimal, responsive static portfolio template for bhushan nimkar.
 
 How to use
 
